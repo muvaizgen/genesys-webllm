@@ -1,0 +1,15 @@
+{
+  "name": "Genesys-webllm",
+  "version": "0.1.1",
+  "private": true,
+  "type": "module",
+  "description": "Hackathon starter: browser-only customer coach with PII redaction + local WebLLM (WebGPU/WASM)",
+  "scripts": {
+    "dev": "node server.js",
+    "start": "node server.js",
+    "postinstall": "node -e \"console.log('✅ Install complete. Use `npm run dev` to start.')\""
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
